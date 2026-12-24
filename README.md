@@ -28,5 +28,5 @@
 ---
 
 #### 📫 Connect with me
-* **LinkedIn:** [https://linkedin.com](https://linkedin.com/in/yurii-prokofiev/)
-* **Resume / CV:** [View CV](https://docs.google.com/document/d/19xKYNIQW5p_3N7htAboNwHL_CD795DcODBR6mRP_h4k/)
+* **LinkedIn:** [Yuriy Prokofiev](https://linkedin.com/in/yurii-prokofiev/)
+* **Resume / CV:** [View Full CV](https://docs.google.com/document/d/19xKYNIQW5p_3N7htAboNwHL_CD795DcODBR6mRP_h4k/)
