@@ -1,6 +1,8 @@
 ### Hi, I'm Yuriy Prokofiev 👋
 
-**Full-Stack .NET Engineer** focused on building reliable web applications, FinTech solutions, and self-hosted tools. Currently working at **TurnKey Lender** and open to new opportunities.
+![Open to Work](https://img.shields.io/badge/Status-Open_to_Work-2ea44f?style=flat-square)
+
+**Full-Stack .NET Engineer** focused on building reliable web applications, FinTech solutions, and self-hosted tools. Currently working at **TurnKey Lender**.
 
 ---
 
